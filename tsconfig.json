@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "incremental": true,
+    "noEmitOnError": true,
+    "noUncheckedIndexedAccess": false,
+    "outDir": "./dist",
+    "removeComments": true
+  },
+  "exclude": ["dist", "node_modules"],
+  "extends": [
+    "./node_modules/@tsconfig/node18/tsconfig.json",
+    "./node_modules/@tsconfig/strictest/tsconfig.json"
+  ],
+  "include": ["./src/**/*.ts"],
+  "ts-node": {
+    "esm": true,
+    "transpileOnly": true
+  }
+}
